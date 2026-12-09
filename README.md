@@ -3,25 +3,47 @@
 </p>
 
 <h1 align="center">digART Copy Manager</h1>
-<p align="center"><strong>Move with confidence.</strong></p>
+<p align="center"><strong>Better file transfers. Same Windows workflow.</strong></p>
 
-Copy Manager is a Windows 11 x64 utility for big file transfers. See what’s moving, decide what to do with duplicates, and verify important moves before the originals are removed.
+<p align="center">
+  Copy a project with thousands of small files. Move an archive to another drive and verify it before the originals are removed. Do both from File Explorer, the way you already work.
+</p>
 
-> **Installer not available yet.** The first verified Windows installer will appear under [GitHub Releases](https://github.com/digart11/Copy-Manager/releases). This repository is the product page and download channel; the application source is private.
+<p align="center">
+  <strong>Windows 11 · x64</strong> &nbsp;·&nbsp; <a href="https://github.com/digart11/Copy-Manager/releases">Release updates</a>
+</p>
 
-![Copy Manager’s transfer window with circular progress, speed graph, and transfer controls](copy-progress.png)
+<p align="center">
+  <img src="copy-progress.png" width="570" alt="Actual Copy Manager transfer window with circular progress, a speed graph, and transfer controls">
+</p>
 
-### Choose how your files move
+## Keep using File Explorer
 
-- **Move locally without copying twice.** Eligible moves on the same volume use a native Windows rename instead of rewriting the data.
-- **Verify the moves that matter.** On supported cross-volume moves, optional Verified Move compares SHA-256 hashes of the source and copied data streams before removing the originals.
-- **Handle duplicates your way.** Choose Replace, Skip, or Keep Both and apply your choice to later conflicts when it makes sense.
-- **Stay in control.** Pause or resume supported transfers. Launch supported copy and move operations from Explorer, and review recent outcomes from the system tray.
+Enable Explorer integration from the system tray, then copy, cut and paste as usual. Supported drag-and-drop operations work there too. Copy Manager handles eligible transfers automatically. If it can’t safely take over an operation, it leaves it to Windows. There’s no new file manager to learn.
 
-![Conflict dialog with Replace, Skip, and Keep Both options](copy-conflict.png)
+## Built for the jobs that add up
 
-![Copy Manager’s tray dashboard showing recent transfer activity](copy-activity.png)
+Moving one big file and copying a folder tree with thousands of small ones are different jobs. Copy Manager reduces per-file preparation overhead on supported paths and can transfer multiple files in parallel. That’s where it’s designed to help: large project trees, folders full of assets, and everyday batches of small files.
 
-<sub>Screenshots show the actual application. Transfer figures are from the pictured run, not a benchmark.</sub>
+Moving an eligible folder to another location **on the same volume**? Copy Manager can move it in place using a native Windows rename instead of copying the contents and deleting the originals.
+
+## Move with confidence
+
+- **Verify an important move.** Optional **Verified Move** compares SHA-256 hashes of source and destination data streams on supported cross-volume moves before removing the originals.
+- **Decide what happens to duplicates.** Choose **Replace**, **Skip**, or **Keep Both**. Apply your choice to later conflicts when it makes sense.
+- **See what’s happening.** Follow progress, speed, and estimated time remaining. Pause or resume supported operations and review recent transfers from the tray.
+
+<p align="center">
+  <img src="copy-conflict.png" width="400" alt="Conflict dialog with Replace, Skip, and Keep Both options">
+</p>
+<p align="center">
+  <img src="copy-activity.png" width="465" alt="Tray dashboard showing recent transfer activity">
+</p>
+
+<sub>Actual application screenshots. The speed shown in the transfer window is from the pictured run, not a benchmark.</sub>
+
+## Availability
+
+The Windows installer isn’t available yet. The first verified installer will be posted under [GitHub Releases](https://github.com/digart11/Copy-Manager/releases).
 
 © 2026 LW. All rights reserved. Copy Manager is a proprietary digART product.
