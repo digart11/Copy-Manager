@@ -16,7 +16,7 @@ In recorded benchmarks, Copy Manager completed a 20,000-file transfer in **3.109
 
 Copy Manager is built to reduce the work of handling each file. The biggest gains in these tests came from batches of small files and mixed folders. The single large file took slightly longer with Copy Manager.
 
-<sub>Historical development measurements from single runs using different timing methods, not a controlled final-version comparison. Actual performance varies by hardware and workload.</sub>
+<sub>These historical development tests used fast NVMe storage and different timing methods for single runs. They’re not a controlled final-version comparison. Your transfer times will vary by drive and workload.</sub>
 
 ![Completion times and files per second for Copy Manager, standard Windows handling, and Robocopy](copy-manager-performance.png)
 
