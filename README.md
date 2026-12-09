@@ -4,17 +4,21 @@
 <p align="center">Built for the transfers that add up: thousands of small files, nested project folders, and batches of assets.</p>
 <p align="center"><strong>Windows 11 · x64</strong> &nbsp;·&nbsp; <a href="https://github.com/digart11/Copy-Manager/releases">Release updates</a></p>
 
-Keep using File Explorer. Copy Manager handles eligible transfers directly from Explorer and leaves unsupported operations to Windows. Its main speed advantage is in batches of small files, where reducing per-file overhead and copying in parallel can make a difference.
+Copy and move files directly from File Explorer. Copy Manager handles eligible transfers while Windows stays in charge of everything else.
 
 <p align="center"><img src="copy-progress.png" width="570" alt="Copy Manager transfer window with circular progress and speed graph"></p>
 
-## Where it helps most: thousands of small files
+## Small files. Big difference.
 
-Copying a folder full of small files means preparing, opening, and processing each file. Copy Manager is built to reduce that work on supported transfers. A single large file is mostly limited by storage throughput, so don't expect the same benefit there.
+In recorded benchmarks, Copy Manager completed a 20,000-file transfer in **3.109 seconds**, compared with **24.248 seconds** using standard Windows handling.
 
-![Historical performance measurements comparing Copy Manager, Windows baseline and Robocopy](copy-manager-performance.png)
+**87% less transfer time for small files. 61% less for mixed files.**
 
-**Historical development measurements, November 2026:** the 20,000-file workload recorded 3.109 seconds with Copy Manager versus 24.248 seconds with the Windows baseline — an elapsed-time ratio of about 7.8:1. The mixed-file workload recorded 61% less time. On the single 5 GiB file, Copy Manager was slightly slower (2.141 s vs. 2.015 s). These were single runs with different timing boundaries, not a controlled Explorer end-to-end comparison or a validated final 1.0 benchmark. Actual results vary with storage and workload.
+Copy Manager is built to reduce the work of handling each file. The biggest gains in these tests came from batches of small files and mixed folders. The single large file took slightly longer with Copy Manager.
+
+<sub>Historical development measurements from single runs using different timing methods, not a controlled final-version comparison. Actual performance varies by hardware and workload.</sub>
+
+![Completion times and files per second for Copy Manager, standard Windows handling, and Robocopy](copy-manager-performance.png)
 
 ## Seamless Windows integration
 
@@ -40,11 +44,10 @@ When files already exist at the destination, choose what to keep. For supported 
 
 <p align="center"><img src="copy-conflict.png" width="400" alt="Replace, Skip and Keep Both conflict dialog"></p>
 <p align="center"><img src="copy-activity.png" width="465" alt="System tray transfer activity dashboard"></p>
-<sub>Actual application screenshots. The speed shown in the transfer window is from the pictured run, not a benchmark.</sub>
 
 ## Availability
 
-The first verified Windows installer will be posted under [GitHub Releases](https://github.com/digart11/Copy-Manager/releases). It is not yet available.
+The Windows installer isn’t available yet. It will be posted under [GitHub Releases](https://github.com/digart11/Copy-Manager/releases).
 
 **Move with confidence.**
 
