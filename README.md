@@ -1,7 +1,7 @@
-<p align="center"><img src="copy-manager-logo.png" width="80" alt="digART Copy Manager logo"></p>
+<p align="center"><img src="copy-manager-logo.png" width="40" alt="digART Copy Manager logo"></p>
 <h1 align="center">digART Copy Manager</h1>
-<p align="center"><strong>A better copy window. The same Windows Explorer workflow.</strong></p>
-<p align="center">See what’s moving, what’s left, and how fast it’s going. Pause, resume, or cancel supported transfers right from the window.</p>
+<p align="center"><strong>Thousands of small files. Less time waiting.</strong></p>
+<p align="center">Copy Manager uses parallel transfers on supported workloads to speed up batches of small files and nested folders. Copy and move files as usual in Windows Explorer.</p>
 <p align="center"><a href="https://github.com/digart11/Copy-Manager/releases/latest"><strong>Download Copy Manager</strong></a> · Windows 11 x64</p>
 
 ## How to tell it’s working
