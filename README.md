@@ -44,4 +44,4 @@ The largest gains in these runs came from batches of small and mixed files, not 
 
 **Move with confidence.**
 
-© 2026 LW. All rights reserved. Copy Manager is a proprietary native Windows application by digART. This repository is for product information and downloads; application source is private.
+LW 2026
