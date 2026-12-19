@@ -18,7 +18,7 @@ Run Setup, launch **digART Copy Manager** from the Start menu, and enable **Expl
 - **Handle big batches.** Copy Manager is built for large files and folder trees with thousands of small files. Eligible same-volume moves use a native Windows rename rather than copying the data again.
 - **See your transfer history.** Open the tray dashboard to review recent activity and transfer totals. Totals are saved across restarts.
 
-<p align="center"><img src="copy-conflict.png" width="400" alt="File conflict dialog with Replace, Skip and Keep Both choices"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/digart11/Copy-Manager/a8af40d7781b040cea3ebf3c637a6fbfc80971a8/copy-conflict.png" width="400" alt="File conflict dialog with Replace, Skip and Keep Both choices"></p>
 <p align="center"><img src="copy-activity.png" width="500" alt="Copy Manager tray dashboard with transfer totals and recent copy and move operations"></p>
 <p align="center"><sub>Tray dashboard shown with illustrative transfer data.</sub></p>
 
