@@ -1,12 +1,22 @@
 <p align="center"><img src="copy-manager-logo.png" width="40" alt="digART Copy Manager logo"></p>
 <h1 align="center">digART Copy Manager</h1>
-<p align="center"><strong>Thousands of small files. Less time waiting.</strong></p>
-<p align="center">Copy Manager uses parallel transfers on supported workloads to speed up batches of small files and nested folders. Copy and move files as usual in Windows Explorer.</p>
-<p align="center"><a href="https://github.com/digart11/Copy-Manager/releases/latest"><strong>Download Copy Manager</strong></a> · Windows 11 x64</p>
+<p align="center"><strong>Copy Manager 1.5.0 for Windows 11 x64</strong></p>
+<p align="center">Copy and move files from Explorer, resolve conflicts and check what happened if a transfer stops.</p>
+<p align="center"><a href="https://github.com/digart11/Copy-Manager/releases/tag/v1.5.0"><strong>Download Setup</strong></a> · <a href="CHANGELOG.md">Changelog</a></p>
+
+## What changed in 1.5.0
+
+- New local folder copies are checked for missing entries before publication.
+- Same-volume moves check that the selected folder is still the same one.
+- Eligible cross-drive moves into sync folders verify data and user streams before removing originals.
+
+## Installation
+
+Check the unsigned Setup executable against the published SHA-256. Finish active transfers and exit the tray before upgrading. The application EXE alone lacks the elevated worker and Explorer extension.
 
 ## How to tell it’s working
 
-Run Setup, launch **digART Copy Manager** from the Start menu, and enable **Explorer integration** from its tray menu. Then copy or move files as usual in Windows Explorer. **If you see the window below instead of the standard Windows dialog, Copy Manager is handling that transfer.** Unsupported operations still use standard Windows handling. Enable **Start with Windows** if you want Copy Manager ready at sign-in.
+Run Setup, launch **digART Copy Manager** from the Start menu, and enable **Explorer integration** from its tray menu. Then copy or move files as usual in Windows Explorer. **If you see the window below instead of the standard Windows dialog, Copy Manager is handling that transfer.** Windows may handle operations declined before acceptance. Enable **Start with Windows** if you want Copy Manager ready at sign-in.
 
 <p align="center"><img src="copy-progress.png" width="570" alt="Copy Manager transfer window showing circular progress, remaining data, transfer speed, and a live speed graph"></p>
 
@@ -20,28 +30,15 @@ Run Setup, launch **digART Copy Manager** from the Start menu, and enable **Expl
 
 <p align="center"><img src="https://raw.githubusercontent.com/digart11/Copy-Manager/a8af40d7781b040cea3ebf3c637a6fbfc80971a8/copy-conflict.png" width="400" alt="File conflict dialog with Replace, Skip and Keep Both choices"></p>
 <p align="center"><img src="copy-activity.png" width="500" alt="Copy Manager tray dashboard with transfer totals and recent copy and move operations"></p>
-<p align="center"><sub>Tray dashboard shown with illustrative transfer data.</sub></p>
+<p align="center"><sub>Tray dashboard shown with illustrative transfer data. Screenshots show earlier builds.</sub></p>
 
-<details>
-<summary>How Explorer integration works</summary>
 
-Copy, cut, paste, and use supported drag-and-drop operations as usual. Copy Manager handles eligible transfers automatically; operations it can’t safely handle stay with Windows.
+## If a transfer stops
 
-![File Explorer routes eligible transfers to Copy Manager and leaves the rest to Windows](copy-manager-integration.svg)
+Open **View details** or press **F1**. Check both locations before retrying. Keep temporary files, backups and the report. A staged file may show its full size even when incomplete. Some items may already have moved.
 
-</details>
+## Limits
 
-<details>
-<summary>Historical small-file benchmarks</summary>
+Local folder checks compare structure and sizes without hashing every file. Some sync-folder merges and administrator-assisted cloud moves are unsupported. An earlier report of a missing 96-byte metadata stream after a Dropbox move remains unresolved.
 
-The largest gains in these runs came from batches of small and mixed files, not from copying one large file.
-
-![Historical completion times and files per second for Copy Manager, standard Windows handling, and Robocopy](copy-manager-performance.png)
-
-<sub>Development-build measurements on fast NVMe storage. The runs used different timing methods and were not a controlled comparison of version 1.0. Actual results depend on the drive and workload.</sub>
-
-</details>
-
-**Move with confidence.**
-
-LW 2026
+© 2026 LW. All rights reserved. See the third-party notices in the distribution.
